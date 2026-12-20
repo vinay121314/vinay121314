@@ -5,6 +5,7 @@ I'm a research analyst who builds tools for data quality, technical research, an
 ## Projects
 
 - **[AI Output Verification Tool](https://github.com/vinay121314/proof-before-done)** · A Python prototype that distinguishes failed checks from missing or stale evidence using six synthetic cases.
+- **[Snippets Template Core](https://github.com/vinay121314/snippets-template-core)** · An offline Python sample from a Windows text expander: reusable template fields, duplicate-trigger checks, and 24 tests.
 - **[Chat Colors](https://github.com/vinay121314/chat-colors)** · A TypeScript Chrome extension for organizing ChatGPT conversations with manual colors and local keyword rules.
 - **[SideNotch](https://github.com/vinay121314/SideNotch)** · An edge-docked C# utility for Windows. The current release puts playback controls one click away without switching apps. [Releases](https://github.com/vinay121314/SideNotch/releases)
 
