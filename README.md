@@ -4,6 +4,7 @@ I'm a research analyst who builds tools for data quality, technical research, an
 
 ## Projects
 
+- **[Workflow QA Dashboard](https://github.com/vinay121314/workflow-qa-dashboard)** · A Python and SQLite demo that flags ticket quality issues, checks completion evidence, and traces findings to their source rows. Uses fictional data.
 - **[AI Output Verification Tool](https://github.com/vinay121314/proof-before-done)** · A Python prototype that distinguishes failed checks from missing or stale evidence using six synthetic cases.
 - **[Snippets Template Core](https://github.com/vinay121314/snippets-template-core)** · An offline Python sample from a Windows text expander: reusable template fields, duplicate-trigger checks, and 24 tests.
 - **[Chat Colors](https://github.com/vinay121314/chat-colors)** · A TypeScript Chrome extension for organizing ChatGPT conversations with manual colors and local keyword rules.
